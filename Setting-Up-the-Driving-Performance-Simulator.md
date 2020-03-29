@@ -2,7 +2,7 @@ _**We use Unreal Engine and Microsoft's open source AirSim simulator for computi
 
 **Setting up the Unreal Engine**
 1. Install [Unreal Engine](https://www.unrealengine.com/) Version 4.18
-2. Install the following Unreal Assets:
+2. Download the following Unreal Assets:
     - https://mshare.xyz/file/AAADl2
     - http://www.mediafire.com/file/1xd6z5egby4zyiy/City_pack.rar
     - http://www.mediafire.com/file/7o2q4xctbz56q61/MRT_Rel1.zip
